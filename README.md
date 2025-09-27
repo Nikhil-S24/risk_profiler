@@ -1,4 +1,4 @@
-AI-Powered Health Risk Profiler (Problem 6)
+# AI-Powered Health Risk Profiler (Problem 6)
 
 This project is a backend service developed using FastAPI that analyzes lifestyle survey responses to generate a structured health risk profile.
 
@@ -52,7 +52,10 @@ JSON
     "exercise": "rarely",
     "diet": "high sugar"
 }
+
 Current Status & Known Issues
 The FastAPI server, input validation guardrails, and all risk-profiling logic are fully functional. The connection to the external AI API is implemented correctly.
 
 The API is currently returning an error due to an account activation/billing issue with the third-party provider (OpenAI), which is external to the code itself. The screenshot below shows a successful Postman test where the local logic works perfectly, but the AI recommendations fall back to the error message as designed.
+
+Additionally, the confidence scoring shown in the example outputs has been deferred, as the current implementation uses a deterministic rules-based engine for risk classification. A confidence score would be implemented in a future version that utilizes a probabilistic AI model for this step.
